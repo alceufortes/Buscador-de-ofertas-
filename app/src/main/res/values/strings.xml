@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CupomRadar</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_coupons">Cupons</string>
+    <string name="nav_free_shipping">Frete Grátis</string>
+    <string name="nav_flash_deals">Relâmpago</string>
+    <string name="nav_alerts">Alertas</string>
+    <string name="search_placeholder">Buscar produto, cupom ou loja…</string>
+    <string name="action_deep_scan">Vasculhar Web</string>
+    <string name="action_scanning">Vasculhando…</string>
+    <string name="action_copy_code">Copiar</string>
+    <string name="action_open_offer">Ir à Loja</string>
+    <string name="action_enable_notifications">Ativar Notificações Push</string>
+    <string name="empty_deals_title">Nenhuma oferta encontrada ainda</string>
+    <string name="empty_deals_subtitle">Toque em Vasculhar Web para buscar cupons e ofertas relâmpago em tempo real.</string>
+    <string name="channel_flash_name">Promoções Relâmpago</string>
+    <string name="channel_flash_desc">Alertas imediatos de quedas de preço e ofertas relâmpago.</string>
+    <string name="channel_coupons_name">Novos Cupons</string>
+    <string name="channel_coupons_desc">Cupons recém-encontrados no Mercado Livre, Shopee e grandes lojas.</string>
+    <string name="channel_watchlist_name">Radar Monitorado</string>
+    <string name="channel_watchlist_desc">Alertas prioritários quando um produto da sua lista entra em promoção.</string>
+</resources>

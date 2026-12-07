@@ -1,0 +1,6 @@
+{
+  "name": "CupomRadar",
+  "description": "Buscador profundo de cupons e promoções relâmpago para Mercado Livre, Shopee e grandes lojas com alertas push em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
